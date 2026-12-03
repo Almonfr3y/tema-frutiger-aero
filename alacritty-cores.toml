@@ -1,0 +1,35 @@
+# Frutiger Aero — cores do Alacritty
+[colors]
+draw_bold_text_with_bright_colors = false
+
+[colors.primary]
+background = "0x0a2a44"
+foreground = "0xe6f4ff"
+
+[colors.cursor]
+text = "0x0a2a44"
+cursor = "0x7abe3c"
+
+[colors.selection]
+text = "0xffffff"
+background = "0x2696dc"
+
+[colors.normal]
+black = "0x12385a"
+red = "0xe5534b"
+green = "0x7abe3c"
+yellow = "0xf2c94c"
+blue = "0x3aa0e6"
+magenta = "0xb07fe0"
+cyan = "0x3fd0d8"
+white = "0xcfe6f5"
+
+[colors.bright]
+black = "0x4a7393"
+red = "0xff7b72"
+green = "0xa6e05a"
+yellow = "0xffe07a"
+blue = "0x78c4ff"
+magenta = "0xd0a8ff"
+cyan = "0x8ff0f5"
+white = "0xffffff"
